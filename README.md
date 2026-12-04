@@ -2,7 +2,8 @@
 
 **Question:** where do payments fail, how much fraud cost can a model remove once you price a false alarm, and does the money the bank settled match what we recorded?
 
-**Live dashboard:** _add Streamlit link_
+**Live dashboard:** https://paypulse-fintech.streamlit.app/  
+**Case study page:** https://minall03.github.io/paypulse/
 
 > Data is **simulated** (60,000 UPI, card, netbanking and wallet payments over 60 days; seeded generator in `analysis/generate_data.py`). Numbers show the method, not real company results.
 
