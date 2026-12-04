@@ -1,0 +1,11 @@
+{
+ "successful_txns": 56779,
+ "settlement_rows": 56608,
+ "missing_in_settlement": 242,
+ "unknown_in_settlement": 15,
+ "duplicate_settlement_ids": 56,
+ "amount_mismatches": 169,
+ "amount_mismatch_value_inr": 773.0,
+ "unsettled_value_inr": 195639,
+ "clean_match_pct": 99.28
+}

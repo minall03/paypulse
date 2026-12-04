@@ -1,0 +1,23 @@
+{
+ "train_txns": 32967,
+ "test_txns": 14127,
+ "test_frauds": 182,
+ "fraud_rate_test": 0.0129,
+ "pr_auc_baseline_random": 0.0129,
+ "logreg": {
+  "roc_auc": 0.734,
+  "pr_auc": 0.05
+ },
+ "gradient_boosting": {
+  "roc_auc": 0.732,
+  "pr_auc": 0.045
+ },
+ "chosen_model": "logreg",
+ "cost_no_model_inr": 208907,
+ "threshold_chosen_on_validation": 0.7,
+ "test_cost_at_chosen_inr": 133106,
+ "test_recall_at_chosen": 0.324,
+ "test_precision_at_chosen": 0.06,
+ "saving_pct": 36.3,
+ "validation_frauds": 154
+}

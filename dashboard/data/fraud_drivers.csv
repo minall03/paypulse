@@ -1,0 +1,11 @@
+feature,coef
+method_Netbanking,-0.68
+merchant_category_digital_goods,0.51
+amount,0.324
+new_device,0.286
+amount_ratio,0.282
+method_Card,0.273
+is_international,0.256
+hour,-0.255
+merchant_category_electronics,-0.199
+merchant_category_grocery,-0.183

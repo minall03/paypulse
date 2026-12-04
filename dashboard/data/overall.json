@@ -1,0 +1,6 @@
+{
+ "txns": 60000,
+ "success_rate": 0.9463,
+ "gmv_success_inr": 37786060,
+ "fraud_rate": 0.0142
+}

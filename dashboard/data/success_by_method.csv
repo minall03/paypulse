@@ -1,0 +1,5 @@
+method,txns,success_rate
+Card,18085,0.9286
+Netbanking,6029,0.9144
+UPI,31048,0.9597
+Wallet,4838,0.9667
